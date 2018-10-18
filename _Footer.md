@@ -1,50 +1,65 @@
-# 基礎的な知識
+# React 環境構築
 
-##  言語についての理解
+## nodist install
+[https://github.com/marcelklehr/nodist/releases](https://github.com/marcelklehr/nodist/releases)
 
-* JavaScriptについて
-* JavaScriptは進化してきている。使えるものが増えたり、書き方もかわったり
+### versionの確認
+```$  nodist -v　```
+※　＄は打たない＄はコマンドプロンプトの先頭を意味する
 
-* ES5
- 現状ほとんどのブラウザで動く形式はES5というバージョン
-* ES6
-ES2015というバージョンが次のスタンダードになる。
+### node.js install
+``` $ nodist dist ```
 
-* CoffeeScript -> Rubyっぽく書けるJavaScriptにコンパイルしてくれる
-* TypeScript -> 型を厳密に書くJavaScript
+### バージョンを選んでNodeのインストール
+``` $ nodist + 10.11.0 ```
 
-## ビルドツール
-ES5以外で書かれた言語はブラウザで使えないのでES5ES5以外で書かれた言語はブラウザで使えないのでES5形式のJavaScriptにコンパイルするツールを使う必要がある。
+### 使うバージョンを指定する
+ ```$ nodist 10.11.0 ```
 
-* Grunt
-* Gulp
-* Webpack
-* create-react-app
+### Nodeのバージョンを確認する
+```$ node -v ```
 
-## フレームワーク
+## npmのアップデート
 
-#### フルスタックなフレームワーク
-* Backbone.js
-* Angular.js
+### npm のバージョン確認
+``` $ npm --version ```
 
-※（フルスタックとは　MVCモデル　）<br>
-※　MVCとは、Model-View-Controllerという３つの分類わけで開発するモデル
+### npm のアップデート
+ ``` $ npm update -g  npm ```
 
-#### Viewに特化したライブラリ
-* React.js + redux
-* Vue.js
+ ## LTS (Long-term Support)とは
+ LTSとは「Long-term Support」のことで、長期間（Maintenanceモードを含めて2年半）にわたってサポートされることを意味しています。
+[LTSリンク](https://github.com/nodejs/Release)
 
-## テンプレートエンジン
-* JSX
-* Pug(Jade)
-※　テンプレートエンジンとは、データとテンプレートを合体させて文字列を作成する仕組み
+## yarnインストール
+``` $ npm install -g yarn ```
 
-Viewを作るための部分をMVCモデルっぽい考え方で作れるようにしたコンポーネント
+## create-react-app インストール
+``` $ npm install -g create-react-app ```
 
-テンプレートエンジンを利用する為に必要な３つの要素
-* データモデル
-* ソーステンプレート
-* テンプレートエンジン
-  * データモデルを受け取る
-  * ソーステンプレートに記述されたコードを処理する
-  * 処理結果をテキストファイルまたはパイプ、ストリームに出力する
+## react 構築
+``` $ create-react-app projectname ```
+
+### 移動
+``` $ cd projectname ```
+
+### テスト実行
+``` $ npm start ```
+
+## Gitの管理を始める
+```projectname $ git init ```
+
+## Git の管理するファイルを追加する
+``` projectname $ git add . ```
+
+
+## 編集する
+
+## Gitにコミットする
+``` git commit ```
+
+##  Git にPsuhする
+``` git push ```
+
+## 本番環境用にビルドする
+``` npm run build ```
